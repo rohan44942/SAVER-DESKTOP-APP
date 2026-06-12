@@ -1,0 +1,18 @@
+# .NET build output
+bin/
+obj/
+
+# Layout test screenshots and reports
+**/layout-test-artifacts/
+
+# Markdown docs (keep README)
+*.md
+!README.md
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
